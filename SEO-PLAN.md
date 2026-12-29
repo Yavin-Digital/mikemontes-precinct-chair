@@ -80,3 +80,20 @@ Head terms such as "Denton County voter registration" are dominated by votedento
 4. **Consistent identity.** Use the same name, title and URL on profiles Mike approves, then add them as `sameAs`. Consider a link from mikemontes.com only if he wants those identities connected.
 5. **Publish on a rhythm.** One or two useful posts a month: election reminders, what happened at county executive committee meetings, convention explainers. Plan a content push before the December 2027 filing deadline.
 6. **Maintain.** Refresh election links and dates each cycle and re-check precinct boundaries yearly.
+
+## Open questions for Mike
+
+These items affect local identity, structured data and page content.
+
+### Answered on December 28, 2026
+
+- **Form and contact email: answered.** Use mike.montes@gmail.com. Forms open an email draft to this address.
+- **Phone: answered.** Keep (817) 812-8946, with `tel:+18178128946` click-to-call links and the same number in Person structured data.
+- **Events: answered.** There are no precinct events scheduled right now. /events/ points visitors to the Denton County Republican Party calendar and Denton County Elections dates. Do not add Event structured data unless a real event is published.
+- **Deputy voter registrar: answered.** Mike is renewing his appointment. Voter-help content describes him as having served as a Volunteer Deputy Voter Registrar and renewing his appointment, and directs registration requests to Denton County Elections for now. The keyword target "deputy voter registrar Denton County" remains, but the copy must not claim a current appointment until renewal is confirmed.
+
+### Still open
+
+- Confirm the 2026 Precinct 4196 boundary description, including The Ridge and Prairie View Farms. The precinct boundary content is unchanged pending this confirmation.
+- Confirm the Facebook group and any other profiles to add as `sameAs`.
+- Decide on the held posts and older archive posts.
