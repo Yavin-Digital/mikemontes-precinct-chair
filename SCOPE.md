@@ -1,15 +1,16 @@
 # Scope
 
-A static, search-first website for Mike Montes, sitting Republican Precinct Chair for Denton County Precinct 4196. Nothing in this repository changes the live site.
+A static, search-first website for Mike Montes, sitting Republican Precinct Chair for Denton County Precinct 4196. The site went live on December 28, 2026. Changes here reach the live domain only after a redeploy.
 
 ## What works now
 
-- **Navigation.** Sticky header with a desktop menu from 1240px and a Menu button below that. Escape closes it. Skip link and breadcrumbs are included.
-- **Contact links.** `tel:` and `mailto:` links throughout. `/contact/?topic=vote|team|coffee|events` preselects a topic.
+- **Navigation.** Sticky header with a desktop menu from 1240px and a Menu button below that. Escape closes it. "Become a Precinct Chair" is emphasized in red. To make room for it, the phone number in the header bar is hidden from 1240px to 1519px; it remains in the footer and on the Contact page. Skip link and breadcrumbs are included.
+- **Contact links.** `tel:` and `mailto:` links throughout. `/contact/?topic=vote|chair|team|coffee|events` preselects a topic.
 - **FAQs.** Native `<details>` elements, visible on the page and mirrored in FAQPage structured data.
 - **Motion.** A short entrance on the hero, a line drawing of the precinct outline and gentle reveals on scroll. All motion is off under `prefers-reduced-motion`. The footer has a Pause motion button that is remembered in the browser.
 - **Map.** A static SVG drawn from Denton County GIS "Voter Precincts (Effective 1/1/2026)". It is illustrative and links to the official maps.
-- **404.** GitHub Pages serves `404.html` automatically.
+- **Become a precinct chair.** The guide links to /contact/?topic=chair with its "Interested in serving? Talk to Mike" section. /become-a-precinct-chair/ is a 301 on Cloudflare Pages and an instant redirect page on the GitHub preview.
+- **404.** GitHub Pages and Cloudflare Pages serve `404.html` automatically.
 
 ## Forms
 
@@ -54,25 +55,27 @@ Every footer carries:
 
 Source: Mike's direction on October 21, 2026 that the line end in "... Mike Montes for Precinct Chair." Texas requires the words "political advertising" (Tex. Elec. Code 255.001). The live wording, "Political Website Paid for by Mike Montes for Precinct Chair 4196," omits them. Keep this text visible and unchanged unless Mike approves a revision.
 
-## Hosting options
+## Hosting and 301 redirects
 
-The live domain is served through Cloudflare from WP Engine.
+Production hosting is prepared on **Cloudflare Pages** (project `mikemontes-precinct-chair`) and has served https://mikemontesforprecinctchair.com/ since December 28, 2026. The *.pages.dev address sends `X-Robots-Tag: noindex`. See `_launch/LAUNCH.md` for DNS, rollback and redeploy steps.
 
-1. **Cloudflare Pages or Workers static assets (recommended).** Free tier, real 301s through `_redirects`, simple DNS cutover if the zone is on Cloudflare.
-2. **Netlify.** Same `_redirects` file and built-in forms.
-3. **Existing Apache host.** Upload the files and use `_launch/htaccess.txt` as `.htaccess`.
-4. **GitHub Pages.** Works with a custom domain but cannot send 301s without a proxy in front.
+- `_launch/_redirects`: 301s generated from `redirects.csv` by `_launch/make-redirects.py`, including trailing-slash variants and patterns for archives, pagination, feeds and old uploads.
+- `_launch/worker.js`: handles only `/` and `/index.php` to 301 old `?p=` and `?page_id=` links.
+- `_launch/_headers`: security and caching headers, plus noindex on *.pages.dev only.
+- If GA4 or any other third-party script is added, check that the Content-Security-Policy in `_launch/_headers` allows it. Standard GA4 hosts are already allowed.
+
+Fallback: `_launch/htaccess.txt` for an Apache host. GitHub Pages alone cannot send 301s.
 
 ## Launch checklist
 
 1. Mike approves the content and answers the open questions below.
-2. Decide whether to keep the email-draft forms or add automatic delivery, and test both forms. Finalize the privacy and terms pages and remove their draft notes.
-3. Add the existing GA4 tag (`G-VG2K3FVDWN`) and disclose it on the privacy page.
-4. Back up the WordPress site. Export redirects and note all MX, SPF and verification DNS records.
-5. Build for production: `python3 _launch/make-launch-build.py ../launch-site`. This removes noindex, leaves out internal docs and fixes the 404 paths. Confirm no page except 404 says noindex and that no `X-Robots-Tag: noindex` header is sent.
-6. Apply the 301s in `redirects.csv`. URLs marked `keep` stay at the same address with a 200. Add a pattern redirect for `/category/*`, `/tag/*` and `/author/*`. Force HTTPS and one hostname.
-7. Spot-check redirects, every page and both forms on a staging URL that is noindexed. Then switch DNS, only with Mike's approval.
-8. Verify a Domain property in Google Search Console, submit `https://mikemontesforprecinctchair.com/sitemap.xml` and request indexing for the main pages. Add Bing Webmaster Tools.
+2. Decide whether to keep the email-draft forms or add automatic delivery, and test both forms. Review the privacy and terms pages. The launch build leaves out their draft notes.
+3. If wanted, add the existing GA4 tag and disclose it on the privacy page in the same deployment. No analytics ran at launch.
+4. Keep a WP Engine backup until you are confident in the new site.
+5. Follow `_launch/LAUNCH.md` to build, deploy and test the launch copy.
+6. If redirects changed, rerun `_launch/make-redirects.py` and `_launch/test-redirects.py`.
+7. DNS was switched on December 28, 2026 with Mike's approval.
+8. Verify Search Console, submit the sitemap and import into Bing Webmaster Tools as described in `_launch/LAUNCH.md`.
 9. Confirm the disclaimer is on every page.
 10. Watch 404s and coverage weekly for the first month. Re-check election links before each election.
 
@@ -89,5 +92,5 @@ The live domain is served through Cloudflare from WP Engine.
 
 ## Limits of the preview
 
-- GitHub Pages cannot set headers, so noindex uses a meta tag. `robots.txt` allows crawling so that tag can be read. An `X-Robots-Tag` example for other hosts is in `_launch/_headers.staging`.
-- Canonical and social image URLs point to the production domain, so link previews won't show an image until launch.
+- GitHub Pages cannot set headers, so noindex uses a meta tag. `robots.txt` allows crawling so that tag can be read. The Cloudflare Pages copy uses an `X-Robots-Tag` header on *.pages.dev instead.
+- Canonical and social image URLs point to the production domain.

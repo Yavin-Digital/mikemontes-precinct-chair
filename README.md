@@ -1,24 +1,25 @@
-# Mike Montes, Precinct Chair 4196: site rebuild (preview)
+# Mike Montes, Precinct Chair 4196: site rebuild
 
 Static HTML, CSS and JavaScript replacement for https://mikemontesforprecinctchair.com.
 
 Preview: https://yavin-digital.github.io/mikemontes-precinct-chair/
 
-The preview is `noindex`. The live WordPress site, its DNS and the domain have not been changed.
+Live since December 28, 2026: https://mikemontesforprecinctchair.com/, hosted on Cloudflare Pages.
+
+The GitHub Pages copy and https://mikemontes-precinct-chair.pages.dev/ are both noindex. This repository does not deploy to the live site automatically; see `_launch/LAUNCH.md` to redeploy.
 
 ## Files
 
 | Path | Purpose |
 |---|---|
-| `index.html`, `*/index.html` | 29 pages with clean URLs |
+| `index.html`, `*/index.html` | 30 pages with clean URLs, plus a preview-only redirect at `/become-a-precinct-chair/` |
 | `404.html` | Not-found page |
 | `assets/` | Images, self-hosted fonts, JavaScript and the source stylesheet |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | Crawl and answer-engine files, written for the production domain |
 | `redirects.csv` | Every known old URL and where it goes |
 | `SCOPE.md` | Functionality and launch checklist |
 | `SEO-PLAN.md` | Baseline, keyword map, changes and next steps |
-| `research/` | URL index and content inventory |
-| `_launch/` | Production build script and ready-made redirect rules |
+| `_launch/` | Launch runbook (`LAUNCH.md`), production build, 301 redirects, headers and test results |
 
 ## Run locally
 
@@ -37,14 +38,15 @@ CSS is inlined in every page to remove a render-blocking request. `assets/css/si
 | URL | H1 |
 |---|---|
 | `/` | Mike Montes, Precinct Chair 4196 Denton County Republican, Argyle, Texas |
-| `/about/` | About Mike Montes, Precinct Chair 4196 |
+| `/about/` | About Mike Montes, Denton County Precinct Chair 4196 |
 | `/precinct-4196/` | Precinct 4196 in Denton County, Texas |
 | `/what-does-a-precinct-chair-do/` | What Does a Precinct Chair Do in Texas? |
 | `/register-to-vote/` | Register to Vote in Denton County |
 | `/get-involved/` | Join the Precinct 4196 Victory Team |
 | `/events/` | Denton County Republican Events |
 | `/denton-county-republican-party-groups-meetings/` | Denton County Republican Groups and Meetings |
-| `/guide-how-to-run-for-precinct-chair-in-denton-county/` | How to Run for Precinct Chair in Denton County |
+| `/guide-how-to-run-for-precinct-chair-in-denton-county/` | How to Become a Precinct Chair in Denton County |
+| `/denton-county-precinct-chairs/` | Denton County Precinct Chairs |
 | `/contact/` | Contact Mike Montes, Precinct Chair 4196 |
 | `/news/` | News and Articles |
 | `/four-new-texans-join-the-119th-congress-including-our-own-brandon-gill/` | Four New Texans Join the 119th Congress, including our own Brandon Gill |

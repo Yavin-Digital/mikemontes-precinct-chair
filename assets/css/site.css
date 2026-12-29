@@ -251,3 +251,12 @@ form.f [aria-invalid=true]{border:2px solid #a81c22;background:#fff7f6}
 form.f .form-alt{display:flex;flex-wrap:wrap;align-items:center;gap:0 .4em;margin:1em 0 0}
 .status p{margin:0 0 .3em}
 .ck input{cursor:pointer}
+
+/* guide */
+.cols2{display:grid;gap:56px 7vw}.cols2>*{min-width:0}
+@media(min-width:900px){.cols2{grid-template-columns:1fr 1fr}}
+.steps .sn{color:var(--red)}.dark .steps .sn{color:var(--redon)}
+.nav a.nav-k{color:var(--red);font-weight:700}
+@media(min-width:1240px){.bar>a:first-child{flex:none}}
+@media(min-width:1240px) and (max-width:1519px){.bar a.barcall{display:none}.bar .logo{width:clamp(170px,13vw,200px)}.bar{gap:20px}.nav ul{gap:clamp(16px,1.6vw,26px)}.nav a:not(.btn){font-size:max(16px,1.2vw)}.nav{margin-right:0}}
+@media(min-width:1100px) and (max-height:760px){.aside{position:static}}

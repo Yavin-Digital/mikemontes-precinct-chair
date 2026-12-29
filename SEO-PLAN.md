@@ -2,23 +2,9 @@
 
 ## Baseline (December 28, 2026)
 
-**Google Search Console:** mikemontesforprecinctchair.com is not in the connected Search Console account, so there is no query, impression or position data.
+**Google Search Console:** mikemontesforprecinctchair.com was not in the connected Search Console account, so there is no query, impression or position data.
 
-**GA4** (property 303316737), Aug 28, 2025 to Dec 27, 2026:
-
-| Channel | Sessions | Users | Engagement rate |
-|---|---|---|---|
-| All | 2,099 | 2,035 | 12.7% |
-| Direct | 1,926 | 1,901 | 10.2% |
-| Organic search | 141 | 105 | 48.9% |
-| Referral | 19 | 19 | 5.3% |
-| Unassigned | 12 | 12 | 0% |
-
-Most direct traffic looks automated: GA4 attributes 1,171 sessions to China, 575 to Singapore and 523 to the United States, and 1,990 to desktop. Treat organic search, about 9 sessions a month, as the real baseline.
-
-- Search sources: Google 112, Bing 18, Yahoo 6, DuckDuckGo 4.
-- Organic landing pages: / 84, /about 34, the running-for-chair guide 10, /contact 2, /elementor-431 2, six other URLs 1 each.
-- Organic sessions by month ranged from 2 (June 2026) to 15 (Oct 2025, Feb 2026, Oct 2026).
+**Analytics:** The site has a GA4 property. The home page, About page and the running-for-precinct-chair guide are the main organic landing pages. Traffic figures are kept privately, outside this public repository.
 
 **Current site**
 
@@ -46,12 +32,13 @@ No search-volume data was available. These targets come from local intent and ex
 
 | Page | Primary | Secondary |
 |---|---|---|
-| / | precinct chair 4196; Mike Montes precinct chair | Denton County precinct chair; precinct chair Argyle TX; Republican precinct chair Argyle |
-| /about/ | Mike Montes | Dr. Mike Montes; Mike Montes Argyle |
+| / | precinct chair 4196; Denton County precinct chair; Mike Montes precinct chair | Republican precinct chair Denton County; precinct chair Argyle TX |
+| /about/ | Mike Montes | Dr. Mike Montes; Mike Montes Argyle; Denton County precinct chair |
+| /denton-county-precinct-chairs/ | Denton County precinct chairs | Denton County Republican precinct chairs; Denton precinct chairs; find my precinct chair Denton County; how many precincts in Denton County |
 | /precinct-4196/ | precinct 4196 | Harvest Argyle precinct; Denton County precinct 4196 map; what precinct is Harvest in |
-| /what-does-a-precinct-chair-do/ | what does a precinct chair do Texas | precinct chair duties; how long is a precinct chair term |
+| /what-does-a-precinct-chair-do/ | what does a precinct chair do Texas | what does a precinct chair do in Denton County; precinct chair duties; how long is a precinct chair term |
 | /register-to-vote/ | Denton County voter registration help | deputy voter registrar Denton County; where to vote Precinct 4196 |
-| /guide-how-to-run-for-precinct-chair-in-denton-county/ | how to run for precinct chair in Denton County | become a precinct chair Texas |
+| /guide-how-to-run-for-precinct-chair-in-denton-county/ | how to become a precinct chair Denton County | run for precinct chair Denton County; precinct chair filing deadline 2028; precinct chair filing fee Texas; become a precinct chair Texas |
 | /get-involved/ | Republican volunteer Denton County | block walking Argyle |
 | /events/ and groups page | Denton County Republican events | Denton County Republican clubs |
 | /contact/ | contact precinct chair 4196 | |
@@ -67,18 +54,27 @@ Head terms such as "Denton County voter registration" are dominated by votedento
 2. **Unique titles, descriptions and one H1 per page**, leading with the topic and place.
 3. **Preserved URLs.** Every ranking WordPress path that still has content is unchanged. Four `/elementor-NNN/` slugs get descriptive names with 301s. Thin and expired URLs redirect to the nearest match.
 4. **Current, cited facts.** The 2022 geography and a dead duties PDF are replaced with checked Texas GOP, VoteTexas and Denton County sources.
-5. **Structured data.** One JSON-LD graph: WebSite, Person, WebPage/ProfilePage/ContactPage, BreadcrumbList, Blog, Article and FAQPage. No Organization, because no filed committee was confirmed. No `sameAs`, because the only social link is a Facebook group. Google shows FAQ rich results only for a narrow set of sites now; the markup is still accurate.
+5. **Structured data.** One JSON-LD graph: WebSite, Person, WebPage/ProfilePage/ContactPage, BreadcrumbList, Blog, Article and FAQPage. Person `memberOf` points to the Denton County Republican Party (dentongop.org). Schema.org has no `areaServed` on Person, so a Service node provided by Mike carries Precinct 4196 as its `areaServed`. The guide adds Article and HowTo markup. There is no Organization for Mike's own campaign, because no filed committee was confirmed. No `sameAs`, because the only social link is a Facebook group. Google shows FAQ rich results only for a narrow set of sites now; the markup is still accurate.
 6. **Answer-ready copy.** Each main page opens with a short, self-contained answer, and `llms.txt` summarizes the site.
 7. **Internal links.** Breadcrumbs, descriptive anchors and related-reading links. No orphan pages.
 8. **Speed.** Static HTML, inline CSS, about 2 KB of JavaScript, self-hosted fonts, responsive WebP.
+
+## Precinct chair cluster
+
+Mike's goal (December 28, 2026) is to show up for "Denton precinct chairs" searches and to make becoming a precinct chair prominent.
+
+- **Guide.** /guide-how-to-run-for-precinct-chair-in-denton-county/ keeps its URL and is the target for becoming and running for chair. /become-a-precinct-chair/ 301s to it.
+- **County overview.** /denton-county-precinct-chairs/ targets plural and "find my chair" searches. It links to the official party list and does not copy other chairs' names or contact details. dentongop.org will likely stay first for navigational searches such as "Denton County precinct chair list"; this page competes on the explainer angle.
+- **Links.** The guide is in the top navigation, high on the home page, in the footer, and linked from the role, About, Get Involved and related article pages.
+- **Claims.** Every rule and date cites the Texas Secretary of State, the Texas Election Code or a party source. The Secretary of State marks its 2028 dates as subject to change in the 2027 session.
 
 ## After launch
 
 1. **Measure.** Verify Search Console and Bing Webmaster Tools. Review queries after 4 and 8 weeks and retitle pages with impressions but few clicks.
 2. **Skip Google Business Profile.** Eligibility requires a business with in-person customer contact during stated hours, which doesn't fit a volunteer precinct chair ([Google's guidelines](https://support.google.com/business/answer/13763036)).
-3. **Earn relevant links.** Ask DCRP whether chair listings can link to chair websites. Offer the voter-help page to neighboring chairs and local Republican clubs. Pitch Harvest community newsletters only where political links are welcome. Do not buy links.
+3. **Earn relevant links.** Ask DCRP whether chair listings can link to chair websites. Offer the become-a-precinct-chair guide and the voter-help page to neighboring chairs and local Republican clubs. Pitch Harvest community newsletters only where political links are welcome. Do not buy links.
 4. **Consistent identity.** Use the same name, title and URL on profiles Mike approves, then add them as `sameAs`. Consider a link from mikemontes.com only if he wants those identities connected.
-5. **Publish on a rhythm.** One or two useful posts a month: election reminders, what happened at county executive committee meetings, convention explainers. Plan a content push before the December 2027 filing deadline.
+5. **Publish on a rhythm.** One or two useful posts a month: election reminders, what happened at county executive committee meetings, convention explainers. Re-check the 2028 dates and Form 2-3 after the 2027 legislative session. Plan a content push in August 2027, before precinct chair filing opens on September 14, 2027, and another before the December 13, 2027 deadline.
 6. **Maintain.** Refresh election links and dates each cycle and re-check precinct boundaries yearly.
 
 ## Open questions for Mike
