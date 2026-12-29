@@ -35,7 +35,10 @@ Most direct traffic looks automated: GA4 attributes 1,171 sessions to China, 575
 | Home page | Performance | Accessibility | Best Practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
 | Current WordPress | 34 | 95 | 61 | 92 | 21.1 s | 0.149 | 600 ms |
-| New (local launch build) | 98 | 100 | 100 | 100 | 2.3 s | 0 | 70 ms |
+| New, GitHub Pages preview | 99 | 100 | 100 | 66* | 2.0 s | 0 | 90 ms |
+| New, launch build (local) | 99 | 100 | 100 | 100 | 2.3 s | 0 | 0 ms |
+
+\*The preview's only failing SEO check is the intentional noindex tag. About and Voter Help scored 100 on performance, accessibility and best practices.
 
 ## Keyword map
 
