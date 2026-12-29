@@ -1,0 +1,3 @@
+# Optional for a Cloudflare Pages or Netlify staging copy. Never ship on production.
+/*
+  X-Robots-Tag: noindex, nofollow

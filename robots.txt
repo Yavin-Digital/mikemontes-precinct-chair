@@ -1,0 +1,6 @@
+# Preview build: every page carries <meta name="robots" content="noindex, nofollow">.
+# Crawling stays allowed so crawlers can see that noindex tag.
+User-agent: *
+Allow: /
+
+Sitemap: https://mikemontesforprecinctchair.com/sitemap.xml
