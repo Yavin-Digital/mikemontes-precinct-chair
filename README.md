@@ -40,7 +40,7 @@ CSS is inlined in every page to remove a render-blocking request. `assets/css/si
 | `/` | Mike Montes, Precinct Chair 4196 Denton County Republican, Argyle, Texas |
 | `/about/` | About Mike Montes, Denton County Precinct Chair 4196 |
 | `/precinct-4196/` | Precinct 4196 in Denton County, Texas |
-| `/what-does-a-precinct-chair-do/` | What Does a Precinct Chair Do in Texas? |
+| `/what-does-a-precinct-chair-do/` | What Do Denton County Precinct Chairs Do? |
 | `/register-to-vote/` | Register to Vote in Denton County |
 | `/get-involved/` | Join the Precinct 4196 Victory Team |
 | `/events/` | Denton County Republican Events |

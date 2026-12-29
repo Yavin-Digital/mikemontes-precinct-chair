@@ -36,7 +36,7 @@ No search-volume data was available. These targets come from local intent and ex
 | /about/ | Mike Montes | Dr. Mike Montes; Mike Montes Argyle; Denton County precinct chair |
 | /denton-county-precinct-chairs/ | Denton County precinct chairs | Denton County Republican precinct chairs; Denton precinct chairs; find my precinct chair Denton County; how many precincts in Denton County |
 | /precinct-4196/ | precinct 4196 | Harvest Argyle precinct; Denton County precinct 4196 map; what precinct is Harvest in |
-| /what-does-a-precinct-chair-do/ | what does a precinct chair do Texas | what does a precinct chair do in Denton County; precinct chair duties; how long is a precinct chair term |
+| /what-does-a-precinct-chair-do/ | what Denton County precinct chairs do | what does a precinct chair do Texas; what does a precinct chair do in Denton County; precinct chair duties; how long is a precinct chair term |
 | /register-to-vote/ | Denton County voter registration help | deputy voter registrar Denton County; where to vote Precinct 4196 |
 | /guide-how-to-run-for-precinct-chair-in-denton-county/ | how to become a precinct chair Denton County | run for precinct chair Denton County; precinct chair filing deadline 2028; precinct chair filing fee Texas; become a precinct chair Texas |
 | /get-involved/ | Republican volunteer Denton County | block walking Argyle |
